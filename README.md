@@ -206,28 +206,7 @@ scripts use the same data-path function in `src/config.py`. A nonstandard
 dataset directory containing `processed/` and `cache/` can be supplied via
 `--root` in both stages. Stage 2 also accepts `--factual_checkpoint`.
 
-## Main configuration
 
-| Setting | Value |
-| --- | ---: |
-| Seed | 1203 |
-| Medication threshold | 0.35 |
-| Hidden dimension | 512 |
-| Attention heads | 4 |
-| Evidence interaction layers | 2 |
-| Factual batch size | 64 |
-| Factual epochs / patience | 100 / 10 |
-| Counterfactual epochs | 200 |
-| Gate rank | 32 |
-| Hard-Concrete temperature | 0.33 |
-| TP / TN representation weights | 0.6 / 0.4 |
-| FP / FN correction weights | 1.0 / 0.0 |
-| Sparsity coefficient | 0.5 |
-
-See the preserved factual settings in `src/config.py` and counterfactual
-settings in `src/train_counterfactual.py`. The original validation-based
-checkpoint selection is preserved. This source distribution does not include
-separate baseline, ablation, plotting, or interpretation-validation scripts.
 
 ## Packaging checks
 
