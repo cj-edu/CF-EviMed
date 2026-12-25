@@ -1,0 +1,15 @@
+data/
+outputs/
+model/
+models/
+checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+*.pt
+*.pth
+*.dill
+*.pkl
+*.npz
+*.csv
+*.jsonl

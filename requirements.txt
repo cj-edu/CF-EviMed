@@ -1,0 +1,9 @@
+# Install a PyTorch build compatible with your CUDA environment.
+# Package versions should match the environment used for the reported experiments.
+torch
+transformers
+numpy
+pandas
+dill
+tqdm
+rdkit
